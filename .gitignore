@@ -1,0 +1,17 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary uploads and reports generated at runtime
+static/uploads/*
+static/reports/*
+
+# Excel/PDF/Temp sheets
+*.pdf
+!claim_pilot_presentation.pdf   # We want to keep the presentation PDF on GitHub!
+
+# Virtual environment
+.venv/
+venv/
+ENV/
